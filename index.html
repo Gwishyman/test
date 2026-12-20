@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Middle Click This Cat</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #111;
+    }
+    a {
+      display: block;
+      cursor: pointer;
+    }
+    img {
+      max-width: 90vw;
+      max-height: 90vh;
+      border-radius: 8px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Wrapping the image in an <a> tag natively supports middle-click to open in a new tab -->
+  <a href="https://example.com" id="cat-link" target="_blank" rel="noopener noreferrer">
+    <img src="https://c.tenor.com/YCIHFVe0UoAAAAAd/tenor.gif" alt="Middle click this cat Right Now">
+  </a>
+
+  <script>
+    const link = document.getElementById('cat-link');
+
+    // Optional: Handle middle-click explicitly if you want custom behavior
+    link.addEventListener('auxclick', (event) => {
+      if (event.button === 1) { // 1 = Middle mouse button
+        window.open('https://example.com', '_blank', 'noopener,noreferrer');
+      }
+    });
+  </script>
+
+</body>
+</html>

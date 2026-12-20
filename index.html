@@ -2,46 +2,21 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Middle Click This Cat</title>
-  <style>
-    body {
-      margin: 0;
-      height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background-color: #111;
-    }
-    a {
-      display: block;
-      cursor: pointer;
-    }
-    img {
-      max-width: 90vw;
-      max-height: 90vh;
-      border-radius: 8px;
-      display: block;
-    }
-  </style>
+  
+  <!-- Tells Discord to render the GIF directly in chat -->
+  <meta property="og:type" content="video.other">
+  <meta property="og:image" content="https://c.tenor.com/YCIHFVe0UoAAAAAd/tenor.gif">
+  <meta property="og:image:type" content="image/gif">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://media1.tenor.com/m/YCIHFVe0UoAAAAAd/cat.gif">
+
+  <!-- Automatically sends anyone who clicks/middle-clicks the Discord embed to example.com -->
+  <meta http-equiv="refresh" content="0; url=https://example.com">
+  <script>
+    window.location.replace("https://example.com");
+  </script>
 </head>
 <body>
-
-  <!-- Wrapping the image in an <a> tag natively supports middle-click to open in a new tab -->
-  <a href="https://example.com" id="cat-link" target="_blank" rel="noopener noreferrer">
-    <img src="https://c.tenor.com/YCIHFVe0UoAAAAAd/tenor.gif" alt="Middle click this cat Right Now">
-  </a>
-
-  <script>
-    const link = document.getElementById('cat-link');
-
-    // Optional: Handle middle-click explicitly if you want custom behavior
-    link.addEventListener('auxclick', (event) => {
-      if (event.button === 1) { // 1 = Middle mouse button
-        window.open('https://example.com', '_blank', 'noopener,noreferrer');
-      }
-    });
-  </script>
-
+  <p>Redirecting...</p>
 </body>
 </html>
